@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профіль - БудЕксперт</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-gray-900">Буд<span class="text-amber-500">Експерт</span></a>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Головна</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Послуги</a>
+                    <a href="projects.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Проєкти</a>
+                    <a href="careers.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Кар'єра</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Про нас</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Контакти</a>
+                </nav>
+                <div id="user-actions" class="hidden md:flex items-center space-x-4">
+                    <!-- Dynamic content -->
+                </div>
+                 <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+         <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <nav class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+                 <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Головна</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Послуги</a>
+                <a href="projects.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Проєкти</a>
+                <a href="careers.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Кар'єра</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Про нас</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Контакти</a>
+                <div id="mobile-user-actions" class="border-t border-gray-200 mt-2 pt-2">
+                    <!-- Dynamic content -->
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-8">
+        <div id="profile-content" class="bg-white p-8 rounded-lg shadow-md max-w-2xl mx-auto text-center hidden">
+             <h1 class="text-3xl font-bold mb-2">Вітаємо, <span id="user-name"></span>!</h1>
+            <p class="text-gray-600 mb-6">Ваш email: <span id="user-email"></span></p>
+            <button id="logout-btn-profile" class="bg-red-500 text-white font-semibold px-6 py-2 rounded-lg hover:bg-red-600 transition-colors">Вийти з акаунту</button>
+        </div>
+        <div id="auth-redirect" class="text-center">
+            <p>Будь ласка, увійдіть, щоб переглянути свій профіль.</p>
+            <a href="index.html" class="text-amber-600 hover:underline">Повернутись на головну</a>
+        </div>
+    </main>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-firestore-compat.js"></script>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

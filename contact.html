@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - БудЕксперт</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-700">
+
+    <!-- Header & Navigation -->
+     <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-gray-900">Буд<span class="text-amber-500">Експерт</span></a>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Головна</a>
+                    <a href="services.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Послуги</a>
+                    <a href="projects.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Проєкти</a>
+                    <a href="careers.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Кар'єра</a>
+                    <a href="about.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Про нас</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-amber-500 transition-colors">Контакти</a>
+                </nav>
+                <div id="user-actions" class="hidden md:flex items-center space-x-4">
+                    <!-- Dynamic content -->
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <nav class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Головна</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Послуги</a>
+                <a href="projects.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Проєкти</a>
+                <a href="careers.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Кар'єра</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Про нас</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-100">Контакти</a>
+                <div id="mobile-user-actions" class="border-t border-gray-200 mt-2 pt-2">
+                    <!-- Dynamic content -->
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-gray-900 text-white py-20">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold">Зв'яжіться з нами</h1>
+                <p class="text-lg md:text-xl mt-4 max-w-3xl mx-auto text-gray-300">Ми готові відповісти на всі ваші запитання та обговорити майбутній проєкт.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form & Details -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Form -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg animate-on-scroll fade-in-left">
+                        <form action="#" method="POST">
+                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Ваше ім'я</label>
+                                    <input type="text" name="name" id="name" class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-amber-500 focus:border-amber-500" placeholder="Іван Петренко">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Номер телефону</label>
+                                    <input type="tel" name="phone" id="phone" class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-amber-500 focus:border-amber-500" placeholder="+380 (XX) XXX-XX-XX">
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Ваше повідомлення</label>
+                                <textarea name="message" id="message" rows="4" class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-amber-500 focus:border-amber-500" placeholder="Розкажіть коротко про ваш проєкт..."></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-amber-500 text-white font-bold text-lg px-8 py-3 rounded-lg hover:bg-amber-600 transition-all duration-300 shadow-lg">Надіслати</button>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- Details -->
+                    <div class="animate-on-scroll fade-in-right">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Наші контакти</h3>
+                        <p class="mb-2"><strong>Адреса:</strong> м. Київ, вул. Будівельників, 1</p>
+                        <p class="mb-2"><strong>Телефон:</strong> +380 (44) 123-45-67</p>
+                        <p class="mb-4"><strong>Email:</strong> contact@budexpert.ua</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-2">Буд<span class="text-amber-500">Експерт</span></h3>
+                    <p class="text-sm">Будуємо надійне майбутнє з 2005 року.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-2">Швидкі посилання</h4>
+                    <ul class="space-y-1">
+                        <li><a href="services.html" class="hover:text-amber-400">Послуги</a></li>
+                        <li><a href="projects.html" class="hover:text-amber-400">Проєкти</a></li>
+                        <li><a href="careers.html" class="hover:text-amber-400">Кар'єра</a></li>
+                    </ul>
+                </div>
+                 <div>
+                    <h4 class="font-semibold text-white mb-2">Контакти</h4>
+                    <p>м. Київ, вул. Будівельників, 1</p>
+                    <p>contact@budexpert.ua</p>
+                    <p>+380 (44) 123-45-67</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
+                <p>&copy; 2025 БудЕксперт. Всі права захищено.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-firestore-compat.js"></script>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

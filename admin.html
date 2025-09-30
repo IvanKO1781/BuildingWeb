@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адмін-панель - БудЕксперт</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-100">
+    <div id="admin-panel" class="hidden">
+        <header class="bg-white shadow-md">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-gray-800">Адмін-панель</h1>
+                <button id="logout-btn" class="bg-red-500 text-white font-semibold px-4 py-2 rounded-lg hover:bg-red-600 transition-colors">Вийти</button>
+            </div>
+        </header>
+
+        <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <!-- Projects Management -->
+            <section id="projects-management" class="bg-white p-6 rounded-lg shadow-md mb-8">
+                <h2 class="text-xl font-bold mb-4">Керування проєктами</h2>
+                <div id="projects-list" class="space-y-4 mb-6">
+                    <!-- Projects will be rendered here -->
+                </div>
+                <form id="project-form" class="border-t pt-4">
+                    <h3 id="project-form-title" class="text-lg font-semibold mb-2">Додати новий проєкт</h3>
+                    <input type="hidden" id="project-id">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input id="project-title" type="text" placeholder="Назва проєкту" class="w-full p-2 border rounded" required>
+                        <input id="project-category" type="text" placeholder="Категорія" class="w-full p-2 border rounded" required>
+                        <input id="project-image" type="text" placeholder="URL зображення" class="w-full p-2 border rounded" required>
+                    </div>
+                    <textarea id="project-description" placeholder="Опис проєкту" class="w-full p-2 border rounded mt-4" rows="3" required></textarea>
+                    <div class="flex items-center mt-4">
+                        <button type="submit" class="bg-amber-500 text-white font-semibold px-4 py-2 rounded-lg hover:bg-amber-600">Зберегти проєкт</button>
+                        <button type="button" id="cancel-edit-project" class="hidden ml-4 text-gray-500 hover:underline">Скасувати редагування</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Vacancies Management -->
+            <section id="vacancies-management" class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold mb-4">Керування вакансіями</h2>
+                <div id="vacancies-list" class="space-y-4 mb-6">
+                    <!-- Vacancies will be rendered here -->
+                </div>
+                <form id="vacancy-form" class="border-t pt-4">
+                    <h3 id="vacancy-form-title" class="text-lg font-semibold mb-2">Додати нову вакансію</h3>
+                    <input type="hidden" id="vacancy-id">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input id="vacancy-title" type="text" placeholder="Назва вакансії" class="w-full p-2 border rounded" required>
+                        <input id="vacancy-details" type="text" placeholder="Деталі (напр. Повна зайнятість, Київ)" class="w-full p-2 border rounded" required>
+                    </div>
+                    <textarea id="vacancy-description" placeholder="Опис вакансії" class="w-full p-2 border rounded mt-4" rows="3" required></textarea>
+                    <div class="flex items-center mt-4">
+                        <button type="submit" class="bg-amber-500 text-white font-semibold px-4 py-2 rounded-lg hover:bg-amber-600">Зберегти вакансію</button>
+                        <button type="button" id="cancel-edit-vacancy" class="hidden ml-4 text-gray-500 hover:underline">Скасувати редагування</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+    
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-firestore-compat.js"></script>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html>
+
